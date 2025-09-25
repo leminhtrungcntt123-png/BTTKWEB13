@@ -1,0 +1,41 @@
+.subject-table {
+    border-collapse: collapse;
+    width: 800px;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+.subject-table th, .subject-table td {
+    border: 3px solid rgb(237, 84, 84);
+    padding: 6px 15px;
+    text-align: left;
+}
+
+.subject-table th {
+    background:rgb(220, 17, 23);
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+}
+.group {
+    background: #ffffff;
+    vertical-align: middle;
+    font-weight: bold;
+    text-align: center;
+    color: #c00;
+}
+.group-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c00;
+    display: block;
+    margin-bottom: 8px;
+    margin:auto;
+}
+.dots {
+    text-align: left;
+    border: none;
+    color: black;
+    font-size: 18px;
+    padding-left: 10px;
+}
