@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>welcome dome</title>
+</head>
+<body>
+    <form name="frm">
+        x=<input type="text" name="expr" size=15> <br>
+        <br>
+        <input type="button" value="Calculate" width="30px" onclick="compute(this.form)">
+        <br>
+        x*x=<span id="result"></span>
+
+    </form>
+    <script>
+        function compute(frm){
+            var x=frm.expr.value;
+            var y=x*x;
+            result.innerHTML=y;
+        }
+    </script>
+</body>
+</html>
